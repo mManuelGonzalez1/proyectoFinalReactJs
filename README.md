@@ -1,16 +1,38 @@
-# React + Vite
+# Ecommerce de montacargas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicacion web en desarrollo para un ecommerce de montacargas, creada con React y Vite.
 
-Currently, two official plugins are available:
+## Estado actual
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Por ahora, la aplicacion muestra una seccion de bienvenida con el titulo del proyecto. El catalogo de productos, el carrito y el resto de las funcionalidades de la tienda aun no estan implementados.
 
-## React Compiler
+## Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- JavaScript (ES modules)
+- ESLint
 
-## Expanding the ESLint configuration
+## Requisitos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Node.js y npm
+
+## Instalacion y ejecucion
+
+Desde esta carpeta, instala las dependencias y ejecuta el servidor de desarrollo:
+
+```bash
+npm install
+npm run dev
+```
+
+Vite mostrara en la terminal la direccion local para abrir la aplicacion en el navegador.
+
+## Comandos disponibles
+
+```bash
+npm run dev      # Inicia el servidor de desarrollo
+npm run build    # Genera la version de produccion en dist/
+npm run preview  # Sirve localmente la version de produccion
+npm run lint     # Ejecuta ESLint
+```
