@@ -11,9 +11,7 @@ function App() {
     <>
       <section id="center">
         <div>
-          <h1>
-            Get started edited in branch feature/setup-layout in a great way
-          </h1>
+          <h1>Bienvenidos a mi Ecomerce con React y Vite de Montacargas</h1>
         </div>
       </section>
     </>
