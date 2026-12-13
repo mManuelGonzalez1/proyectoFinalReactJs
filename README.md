@@ -1,38 +1,82 @@
 # Ecommerce de montacargas
 
-Aplicacion web en desarrollo para un ecommerce de montacargas, creada con React y Vite.
+Aplicación web en desarrollo para la venta de montacargas, creada con React y Vite.
 
 ## Estado actual
 
-Por ahora, la aplicacion muestra una seccion de bienvenida con el titulo del proyecto. El catalogo de productos, el carrito y el resto de las funcionalidades de la tienda aun no estan implementados.
+La interfaz actual incluye:
 
-## Tecnologias
+- Encabezado con logo, navegación e iconos.
+- Menú con las secciones Montacargas, Servicios, Sobre nosotros y Contacto.
+- Iconos de búsqueda, perfil y carrito mediante `react-icons`.
+- Título de bienvenida.
+- Diseño responsive adaptable a celulares y dispositivos medianos.
+
+El catálogo de productos, el carrito y las demás funcionalidades del ecommerce todavía no están implementados.
+
+## Tecnologías
 
 - React 19
-- Vite
-- JavaScript (ES modules)
+- Vite 8
+- JavaScript con módulos ES
+- CSS3
+- React Icons
 - ESLint
 
 ## Requisitos
 
-- Node.js y npm
+- Node.js
+- npm
 
-## Instalacion y ejecucion
+## Instalación y ejecución
 
-Desde esta carpeta, instala las dependencias y ejecuta el servidor de desarrollo:
+Desde la carpeta del proyecto:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Vite mostrara en la terminal la direccion local para abrir la aplicacion en el navegador.
+Vite mostrará en la terminal la dirección local para abrir la aplicación en el navegador.
 
 ## Comandos disponibles
 
 ```bash
 npm run dev      # Inicia el servidor de desarrollo
-npm run build    # Genera la version de produccion en dist/
-npm run preview  # Sirve localmente la version de produccion
+npm run build    # Genera la versión de producción en dist/
+npm run preview  # Sirve localmente la versión de producción
 npm run lint     # Ejecuta ESLint
 ```
+
+## Estructura del proyecto
+
+```text
+src/
+├── App.jsx
+├── App.css
+├── index.css
+├── main.jsx
+└── components/
+    ├── Header.jsx
+    ├── NavBar.jsx
+    └── IconsContainer.jsx
+```
+
+## Componentes principales
+
+- `App.jsx`: componente principal y estructura de la página.
+- `Header.jsx`: muestra el encabezado de la aplicación.
+- `NavBar.jsx`: contiene el menú de navegación.
+- `IconsContainer.jsx`: contiene los iconos de búsqueda, usuario y carrito.
+- `App.css`: contiene los estilos principales, variables de color y estilos responsive.
+
+## Paleta de colores
+
+- Gris claro: `#e7e7e7`
+- Azul oscuro: `#16324f`
+- Amarillo: `#ffc928`
+- Rojo: `#d62828`
+
+## Logo
+
+El componente `Header.jsx` intenta cargar la imagen `logo.png`. Debes colocar el archivo del logo en la carpeta `public/` o actualizar la ruta usada en el atributo `src`.
