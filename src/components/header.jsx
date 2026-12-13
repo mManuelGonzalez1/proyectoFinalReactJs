@@ -1,13 +1,14 @@
 //Components
-import { Navbar } from "./NavBar.jsx";
+import { NavBar } from "./NavBar.jsx";
 import { IconsContainer } from "./IconsContainer.jsx";
 
-export function Header() {
+function Header() {
   return (
     <header className="header">
       <img src="logo.png" alt="Logo" />
-      <Navbar />
+      <NavBar />
       <IconsContainer />
     </header>
   );
 }
+export default Header;
