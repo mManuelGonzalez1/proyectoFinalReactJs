@@ -3,10 +3,132 @@
   margin: 0;
   box-sizing: border-box;
 }
-header {
-  background-color: #e90b7a;
-  padding: 1rem;
+
+:root {
+  --gris-claro: #e7e7e7;
+  --azul-obscuro: #16324f;
+  --amarillo: #ffc928;
+  --rojo: #d62828;
+}
+
+body {
+  min-width: 320px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--gris-claro);
+}
+
+.header {
+  width: 100%;
+  min-height: 96px;
+  display: grid;
+  grid-template-columns: 220px 1fr 220px;
+  align-items: center;
+  gap: 24px;
+  padding: 16px 32px;
+  background-color: var(--gris-claro);
+  border-bottom: 5px solid var(--azul-obscuro);
+}
+
+.header img {
+  width: 180px;
+  max-height: 64px;
+  object-fit: contain;
+  justify-self: start;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 3vw, 40px);
+  list-style: none;
+}
+
+.navbar-item a {
+  color: var(--azul-obscuro);
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 10px 4px;
+  border-bottom: 3px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar-item a:hover,
+.navbar-item a:focus {
+  color: var(--rojo);
+  border-bottom-color: var(--amarillo);
+}
+
+.icons-container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 18px;
+}
+
+.icons-container .icon {
+  width: 24px;
+  height: 24px;
+  color: var(--azul-obscuro);
+  cursor: pointer;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.icons-container .icon:hover {
+  color: var(--rojo);
+  transform: translateY(-2px);
+}
+
+#center {
+  max-width: 1100px;
+  margin: 48px auto;
+  padding: 32px;
   text-align: center;
-  font-size: 1.5rem;
-  font-weight: bold;
+  color: var(--azul-obscuro);
+}
+
+#center h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.15;
+  border-bottom: 6px solid var(--amarillo);
+}
+
+@media (max-width: 900px) {
+  .header {
+    grid-template-columns: 1fr auto;
+    gap: 12px;
+  }
+
+  .navbar {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .navbar-menu {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 560px) {
+  .header {
+    padding: 12px 16px;
+  }
+
+  .header img {
+    width: 140px;
+  }
+
+  .icons-container {
+    gap: 10px;
+  }
+
+  .navbar-menu {
+    gap: 8px 16px;
+  }
+
+  #center {
+    margin: 24px auto;
+    padding: 20px;
+  }
 }
