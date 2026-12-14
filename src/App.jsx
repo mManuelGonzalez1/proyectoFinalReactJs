@@ -1,15 +1,16 @@
-import Header from "./components/Header.jsx";
+import Header from "./components/header.jsx";
 import "./App.css";
+import { Greating } from "./components/Greating.jsx";
 
 function App() {
   return (
     <>
       <Header />
-      <section id="center">
-        <div>
-          <h1>Bienvenidos a mi Ecomerce con React y Vite de Montacargas</h1>
-        </div>
-      </section>
+      <main>
+        <section id="center">
+          <Greating nombre="Manuel Felipe" />
+        </section>
+      </main>
     </>
   );
 }
